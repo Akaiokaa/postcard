@@ -1,4 +1,4 @@
-import {describe, it, beforeEach, expect} from 'vitest';
+import {describe, it, expect} from 'vitest';
 import {createMemoryStore} from '../store.js';
 
 describe("in memory store", () => {
